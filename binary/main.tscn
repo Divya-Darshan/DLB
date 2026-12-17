@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bqyj4duv3rrlm" path="res://player/player.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://8ach35e0y8h2" path="res://model/church.blend" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cicurg7u6dtrw" path="res://model/angel1.blend" id="3_h2yge"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0xm2m"]
 sky_top_color = Color(0, 0.0041225795, 0.01627989, 1)
@@ -82,3 +83,9 @@ displacement_sharpness = 0.5
 show_checkered = true
 top_level = true
 metadata/_edit_lock_ = true
+
+[node name="angel1" parent="." unique_id=1672043664 instance=ExtResource("3_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.01033, 6731.64, -3.4416409)
+
+[node name="angel2" parent="." unique_id=77864774 instance=ExtResource("3_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.01033, 6731.64, -3.4416409)

@@ -1,2 +1,2 @@
-SPEED=2.0
+SPEED=5.0
 JUMP=6.0
